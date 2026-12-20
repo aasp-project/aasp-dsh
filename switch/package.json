@@ -1,0 +1,51 @@
+{
+  "name": "@aasp/dsh-example-switch",
+  "description": "An independent AASP Switch application with a native DSH Web route",
+  "author": "AASP Project",
+  "version": "0.1.1-preview.11",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "engines": {
+    "dsh": "0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "app": {
+      "id": "switch",
+      "projections": [
+        "enabled"
+      ]
+    }
+  },
+  "files": [
+    "*.js",
+    "lib",
+    "cordis.patch.yml",
+    "LICENSES",
+    "DISTRIBUTION.md",
+    "README.zh-CN.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aasp-project/aasp-dsh.git",
+    "directory": "switch"
+  },
+  "homepage": "https://github.com/aasp-project/aasp-dsh#readme",
+  "bugs": {
+    "url": "https://github.com/aasp-project/aasp-dsh/issues"
+  },
+  "keywords": [
+    "aasp",
+    "agent",
+    "human-in-the-loop",
+    "dsh-example-switch"
+  ],
+  "private": true
+}

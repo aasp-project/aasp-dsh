@@ -1,0 +1,42 @@
+{
+  "name": "@aasp/dsh-application",
+  "version": "0.1.1-preview.5",
+  "description": "Register an AASP application with the DSH manager",
+  "author": "AASP Project",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "*.js",
+    "CC-BY-4.0.txt"
+  ],
+  "dependencies": {
+    "@aasp/core": "0.1.1-preview.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aasp-project/aasp-dsh.git",
+    "directory": "packages/application"
+  },
+  "homepage": "https://github.com/aasp-project/aasp-dsh#readme",
+  "bugs": {
+    "url": "https://github.com/aasp-project/aasp-dsh/issues"
+  },
+  "keywords": [
+    "aasp",
+    "agent",
+    "human-in-the-loop",
+    "dsh-application"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "tag": "preview",
+    "registry": "https://registry.npmjs.org/"
+  }
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: example-aasp-switch
+      name: '@aasp/dsh-example-switch'

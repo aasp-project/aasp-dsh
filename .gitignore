@@ -1,0 +1,12 @@
+node_modules/
+vendor/
+.env*
+*.tgz
+*.log
+*.key
+*.pem
+.DS_Store
+.runtime/
+.cordis/
+__pycache__/
+reports/

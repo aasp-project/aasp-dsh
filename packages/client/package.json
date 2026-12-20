@@ -1,0 +1,43 @@
+{
+  "name": "@aasp/dsh-client",
+  "version": "0.1.1-preview.6",
+  "description": "AASP DSH client binding and local transport",
+  "author": "AASP Project",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./hrs": "./hrs.js"
+  },
+  "files": [
+    "*.js",
+    "CC-BY-4.0.txt"
+  ],
+  "dependencies": {
+    "@aasp/core": "0.1.1-preview.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aasp-project/aasp-dsh.git",
+    "directory": "packages/client"
+  },
+  "homepage": "https://github.com/aasp-project/aasp-dsh#readme",
+  "bugs": {
+    "url": "https://github.com/aasp-project/aasp-dsh/issues"
+  },
+  "keywords": [
+    "aasp",
+    "agent",
+    "human-in-the-loop",
+    "dsh-client"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "tag": "preview",
+    "registry": "https://registry.npmjs.org/"
+  }
+}

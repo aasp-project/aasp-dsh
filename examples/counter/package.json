@@ -1,0 +1,49 @@
+{
+  "name": "@aasp/dsh-example-counter",
+  "version": "0.1.1-rc.6",
+  "description": "Counter application plugin for DSH",
+  "author": "AASP Project",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "*.js",
+    "CC-BY-4.0.txt"
+  ],
+  "dependencies": {
+    "@aasp/application": "0.2.0-rc.6",
+    "@aasp/core": "0.1.1-preview.5",
+    "@aasp/dsh-application": "0.1.1-preview.5"
+  },
+  "dsh": {
+    "app": {
+      "id": "counter",
+      "projections": [
+        "count",
+        "last"
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aasp-project/aasp-dsh.git",
+    "directory": "examples/counter"
+  },
+  "homepage": "https://github.com/aasp-project/aasp-dsh#readme",
+  "bugs": {
+    "url": "https://github.com/aasp-project/aasp-dsh/issues"
+  },
+  "keywords": [
+    "aasp",
+    "agent",
+    "human-in-the-loop",
+    "dsh-example-counter"
+  ],
+  "private": true
+}

@@ -1,0 +1,64 @@
+{
+  "name": "@aasp/dsh-host",
+  "version": "0.1.0-preview.16",
+  "description": "Standalone AASP Host and application directory for DSH Web",
+  "author": "AASP Project",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "dsh": "0.3.0-rc.2",
+    "node": "^24.22.3 || >=26.13.1"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./directory": "./directory.js",
+    "./client": "./client.js",
+    "./source": "./source.d.ts"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  },
+  "files": [
+    "*.js",
+    "cordis.patch.yml",
+    "lib",
+    "LICENSES",
+    "README.zh-CN.md",
+    "DISTRIBUTION.md",
+    "source.d.ts"
+  ],
+  "dependencies": {
+    "zod": "4.6.6"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aasp-project/aasp-dsh.git",
+    "directory": "packages/host"
+  },
+  "homepage": "https://github.com/aasp-project/aasp-dsh#readme",
+  "bugs": {
+    "url": "https://github.com/aasp-project/aasp-dsh/issues"
+  },
+  "keywords": [
+    "aasp",
+    "agent",
+    "human-in-the-loop",
+    "dsh-host"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "tag": "preview",
+    "registry": "https://registry.npmjs.org/"
+  }
+}

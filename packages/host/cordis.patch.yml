@@ -1,0 +1,5 @@
+- insert:
+    - id: aasp-host
+      name: '@aasp/dsh-host'
+    - id: aasp-directory
+      name: '@aasp/dsh-host/directory'
