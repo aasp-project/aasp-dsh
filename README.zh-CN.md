@@ -7,15 +7,21 @@
 
 [English](README.md) · AASP Project
 
+npm · [@aasp/dsh-host](https://www.npmjs.com/package/@aasp/dsh-host) · [@aasp/dsh-application](https://www.npmjs.com/package/@aasp/dsh-application) · [@aasp/dsh-client](https://www.npmjs.com/package/@aasp/dsh-client)
+
+目前 `@preview` 和 `@latest` 均指向预览版。
+
 刷新页面后，开关还亮着吗？安装宿主和小型应用 Switch，就能看清 DSH Web 中的浏览器视图和运行实例各自何时结束。
 
 ![开关已点亮。刷新保留灯的状态，停止后重置。](brand/switch.png)
 
 [查看演示](https://github.com/aasp-project/aasp/blob/main/docs/tour.zh-CN.md) · [生成 Pulse](DEVELOPING.zh-CN.md)
 
-> [预览文件](https://github.com/aasp-project/aasp/releases/tag/preview-0.1.0) · 发布后请从发行附件选择 `AASP-Public-Preview-0.1.0.zip`，核验 SHA-256 后解压。GitHub 自动生成的源码 ZIP 不含完整交付工具。
+> [预览文件](https://github.com/aasp-project/aasp/releases/tag/preview-0.1.0) · 请从发行附件选择 `AASP-Public-Preview-0.1.0.zip`，核验 SHA-256 后解压。GitHub 自动生成的源码 ZIP 不含完整交付工具。
 
 **Project Atlas** 的访谈室灯是模拟开关。启动、点亮并刷新，检查同一实例是否仍在运行。
+
+三个 DSH 运行时主入口采用 JavaScript，本预览版未随主入口提供 TypeScript 声明。可选的 `@aasp/dsh-host/source` 类型扩展仅用于单独的类型集成。
 
 ## 在两个窗口里操作同一个开关
 
@@ -90,3 +96,6 @@ Todo 默认英文，点「中文」切换。用「Second view ↗」（协作窗
 - [@aasp/dsh-client](docs/packages-client.zh-CN.md)
 
 ---
+
+
+代码 · [MIT](https://github.com/aasp-project/aasp/blob/main/LICENSES/MIT.txt)　文档 · [CC BY 4.0](https://github.com/aasp-project/aasp/blob/main/LICENSES/CC-BY-4.0.txt)

@@ -7,15 +7,21 @@
 
 DSH 0.3.0-rc.2 · AASP Project · [中文](README.zh-CN.md)
 
+npm · [@aasp/dsh-host](https://www.npmjs.com/package/@aasp/dsh-host) · [@aasp/dsh-application](https://www.npmjs.com/package/@aasp/dsh-application) · [@aasp/dsh-client](https://www.npmjs.com/package/@aasp/dsh-client)
+
+Both `@preview` and `@latest` currently select preview builds.
+
 What survives a refresh? Install the host and the tiny Switch application to see how DSH Web separates a browser view from a running AASP instance.
 
 ![Switch is on. Refresh preserves the light, while stopping resets it.](brand/switch.png)
 
 [See the workflow](https://github.com/aasp-project/aasp/blob/main/docs/tour.md)
 
-> [Preview files](https://github.com/aasp-project/aasp/releases/tag/preview-0.1.0) · When available, choose `AASP-Public-Preview-0.1.0.zip` under release assets. Verify its SHA-256 before extracting. GitHub’s automatic source ZIP omits the assembled kit.
+> [Preview files](https://github.com/aasp-project/aasp/releases/tag/preview-0.1.0) · Choose `AASP-Public-Preview-0.1.0.zip` under release assets. Verify its SHA-256 before extracting. GitHub’s automatic source ZIP omits the assembled kit.
 
 The **Project Atlas** interview room light is a simulated Switch. Start it, turn it on and refresh to check that the same instance is still running.
+
+The three DSH runtime entry points are JavaScript. They do not ship root TypeScript declarations in this preview. The optional `@aasp/dsh-host/source` augmentation covers a separate type integration.
 
 ## A switch you can open twice
 
@@ -101,3 +107,6 @@ The binding uses the experimental plugin record API in DSH 0.3.0-rc.2. The DSH C
 Run `bash ci.sh` at the repository root. Optionally set HOST_TGZ to the absolute archive path. [Type setup](packages/host/README.md) · [Strict configuration](tests/consumer/tsconfig.json) · [Assertions](tests/consumer/index.ts)
 
 ---
+
+
+Code · [MIT](https://github.com/aasp-project/aasp/blob/main/LICENSES/MIT.txt)　Documentation · [CC BY 4.0](https://github.com/aasp-project/aasp/blob/main/LICENSES/CC-BY-4.0.txt)
